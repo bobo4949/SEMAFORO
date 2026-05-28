@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#121212">
+
+    <!-- Risultato Attuale Centrato -->
+    <TextView
+        android:id="@+id/tvRisultato"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tempo: 0 ms"
+        android:textColor="#FFFFFF"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="10dp" />
+
+    <!-- Record Assoluto Centrato -->
+    <TextView
+        android:id="@+id/tvMigliorTempo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Record Assoluto: -- ms"
+        android:textColor="#FFEB3B"
+        android:textSize="22sp"
+        android:textStyle="italic"
+        android:gravity="center"
+        android:layout_marginBottom="40dp" />
+
+    <!-- Cronologia Storica -->
+    <TextView
+        android:id="@+id/tvLeaderboard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:maxHeight="150dp"
+        android:text="ULTIMI RECORD:"
+        android:textColor="#BBBBBB"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:layout_marginBottom="40dp" />
+
+    <Button
+        android:id="@+id/btnRestart"
+        android:layout_width="260dp"
+        android:layout_height="60dp"
+        android:text="GIOCA ANCORA"
+        android:backgroundTint="#4CAF50"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnCancellaStoria"
+        android:layout_width="260dp"
+        android:layout_height="wrap_content"
+        android:text="CANCELLA CRONOLOGIA"
+        android:backgroundTint="#D32F2F"
+        android:layout_marginBottom="12dp"/>
+
+</LinearLayout>

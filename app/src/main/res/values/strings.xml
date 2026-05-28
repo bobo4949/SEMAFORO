@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">semaforo</string>
+    <string name="benvenuto_nel_gioco">Benvenuto nel Gioco!</string>
+    <string name="inserisci_il_tuo_nome">Inserisci il tuo nome</string>
+    <string name="accedi">ACCEDI</string>
+    <string name="tempo_corrente">TEMPO CORRENTE: %1$ds</string>
+    <string name="stato_pronto">STATO: PRONTO</string>
+    <string name="btn_start">START</string>
+    <string name="btn_stop">STOP</string>
+    <string name="btn_restart">VEDI RISULTATO (RESTART)</string>
+    <string name="risultato_utente">%1$s, hai totalizzato: %2$d secondi!</string>
+    <string name="cronologia_punteggi">CRONOLOGIA PUNTEGGI:\n</string>
+    <string name="nessun_record">Nessun record precedente trovato.</string>
+    <string name="condividi_punteggio">Ho appena fatto %1$d secondi nel gioco del Semaforo TPSIT!</string>
+    <string name="titolo_condividi">Condividi il tuo punteggio tramite:</string>
+</resources>
